@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+
+# Claude Code
+.claude/
+
+# Output
+*.json
+!requirements.json
+
+# Environment
+.env
+.env.local
+
+# OS
+Thumbs.db
+.DS_Store
